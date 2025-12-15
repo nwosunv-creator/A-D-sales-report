@@ -4,7 +4,6 @@ Introduction
 <img width="1311" height="535" alt="screeen 1" src="https://github.com/user-attachments/assets/887cdea8-e675-4d1f-a465-6f56dbd7c2bf" />
 
 
-Press enter or click to view image in full size
 
 This report provides an overview and analysis of A & D’s sales performance over the selected period. It examines sales trends across product categories, regions, and time to identify key drivers of revenue and areas of growth. The insights from this report are intended to support informed decision-making, improve sales strategies, and enhance overall business performance
 
