@@ -1,5 +1,7 @@
 # A-D-sales-report
 The A&amp;D Sales Report provides a comprehensive company’s sales performance across products, regions, and time periods, with identifying key drivers of revenue for improvement. This report analyzes historical sales data to evaluate trends, customer behavior, and overall business performance, serving as a foundation for data-driven decision-making
+
+
 Introduction
 <img width="1311" height="535" alt="screeen 1" src="https://github.com/user-attachments/assets/887cdea8-e675-4d1f-a465-6f56dbd7c2bf" />
 
